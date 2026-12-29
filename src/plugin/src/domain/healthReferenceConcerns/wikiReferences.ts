@@ -9,9 +9,9 @@
  * `src/domain/healthReference.ts` (R10(a)).
  */
 
-import { escapeRegExp } from '@engine/primitives/sanitization';
-import { sanitizeSafeExternalHttpUrl } from '../inputSanitization';
-import { APP_LOCALE, normalizeBcp47LanguageTag, PREDEFINED_SPECIES_PRESETS } from '../models';
+import { escapeRegExp } from '@askkim/offline-pwa-engine/engine/primitives/sanitization';
+import { sanitizeSafeExternalHttpUrl } from '@askkim/pedigree-host/domain/inputSanitization';
+import { APP_LOCALE, normalizeBcp47LanguageTag, PREDEFINED_SPECIES_PRESETS } from '@askkim/pedigree-host/domain/models';
 import type { HealthWikiReference, PreferredWikiSource, RestrictedWikiSource } from './shared';
 import { DEFAULT_ALLOWED_WIKI_LANGUAGES } from './shared';
 import {

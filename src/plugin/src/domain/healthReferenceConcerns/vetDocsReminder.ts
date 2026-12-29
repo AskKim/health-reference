@@ -8,7 +8,7 @@
  * Vet PDF backup reminder evaluation moved verbatim out of `src/domain/healthReference.ts` (R10(a)).
  */
 
-import { localDayIso, nowEpochMs } from '../models';
+import { localDayIso, nowEpochMs } from '@askkim/pedigree-host/domain/models';
 import type { VetDocsBackupReminderEvaluation, VetDocsFolderMeta } from './shared';
 import { INITIAL_UNVERIFIED_GRACE_DAYS, normalizeReminderIntervalDays } from './shared';
 

@@ -9,7 +9,7 @@
  * `src/domain/healthReference.ts` (R10(a)).
  */
 
-import { foldSearchText, sanitizeSingleLineText } from '../inputSanitization';
+import { foldSearchText, sanitizeSingleLineText } from '@askkim/pedigree-host/domain/inputSanitization';
 import type { VetDocFileEntry, VetDocsFolderMeta } from './shared';
 import { DEFAULT_VET_DOCS_REMINDER_INTERVAL_DAYS, normalizeReminderIntervalDays } from './shared';
 

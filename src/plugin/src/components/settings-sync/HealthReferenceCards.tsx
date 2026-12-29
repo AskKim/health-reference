@@ -27,7 +27,7 @@ import {
   PreferredWikiSource,
   RestrictedWikiSource,
 } from '../../domain/healthReference';
-import { APP_LOCALE } from '../../domain/models';
+import { APP_LOCALE } from '@askkim/pedigree-host/domain/models';
 
 interface HealthWikiCardsSectionProps {
   readonly speciesName: string;

@@ -9,8 +9,8 @@
  * verbatim out of `src/domain/healthReference.ts` (R10(a)).
  */
 
-import { SLUG_NON_ALNUM_PATTERN, sanitizeSingleLineText } from '../inputSanitization';
-import { APP_LOCALE, extractBaseLanguageCode, normalizeBcp47LanguageTag } from '../models';
+import { SLUG_NON_ALNUM_PATTERN, sanitizeSingleLineText } from '@askkim/pedigree-host/domain/inputSanitization';
+import { APP_LOCALE, extractBaseLanguageCode, normalizeBcp47LanguageTag } from '@askkim/pedigree-host/domain/models';
 import type { HealthWikiReference, PreferredWikiSource, RestrictedWikiSource } from './shared';
 import { DEFAULT_ALLOWED_WIKI_LANGUAGES } from './shared';
 

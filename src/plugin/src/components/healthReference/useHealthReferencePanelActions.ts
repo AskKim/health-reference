@@ -9,10 +9,10 @@ import {
   findMatchingRestrictedWikiSource,
   evaluateVetDocsBackupReminder,
 } from '../../domain/healthReference';
-import { sanitizeFileName, validateUploadFileSize } from '../../domain/inputSanitization';
+import { sanitizeFileName, validateUploadFileSize } from '@askkim/pedigree-host/domain/inputSanitization';
 import { isPdfFileName } from '../../domain/healthReference';
-import { formatByteSizePure } from '../../domain/imageOptimizationSpec';
-import { downloadBlobDirect } from '@utils/webFileActions';
+import { formatByteSizePure } from '@askkim/pedigree-host/domain/imageOptimizationSpec';
+import { downloadBlobDirect } from '@askkim/pedigree-host/utils/webFileActions';
 import { MAX_VET_PDF_PREVIEW_BYTES } from '../../domain/healthReference';
 import type { HealthReferencePanelProps } from '../HealthReferencePanelPluginProps';
 import type { HealthReferencePanelState } from './useHealthReferencePanelState';

@@ -21,9 +21,9 @@ import {
   MANUAL_OFFLINE_LINK_MESSAGE,
   useConnectivityStatus,
 } from '../app/ports/storageProtection';
-import { downloadBlobDirect } from '@utils/webFileActions';
+import { downloadBlobDirect } from '@askkim/pedigree-host/utils/webFileActions';
 import { useAccessibleDialog } from '@askkim/offline-pwa-engine/react/useAccessibleDialog';
-import { DialogShell } from './DialogShell';
+import { DialogShell } from '@askkim/pedigree-host/components/DialogShell';
 import { ModuleBadge } from './ModuleBadgeInspectorHost';
 import { HealthWikiCardsSection } from './settings-sync/HealthReferenceCards';
 import type {

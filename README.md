@@ -2,7 +2,7 @@
 
 Route-less Health Reference wiki links, local veterinary PDF folder pointer, and document backup reminder plugin for The Free Pedigree Project.
 
-- **Version:** `0.1.0-alpha.1` (Alpha V1)
+- **Version:** `0.1.0-alpha.3` (Alpha V1)
 - **Module ID:** `healthReference`
 - **Kind:** `panel`
 - **Default status:** `hidden`
@@ -22,18 +22,9 @@ Extracted verbatim under `src/plugin/` (15 file(s)). The compiled package entryp
 
 ## Host-Supplied Dependencies (Not Yet Extracted)
 
-These imports are resolved by the host app (`AskKim/A3-5` / `AskKim/Pedigree`) during app bundling:
-
 - `@app/PlatformBridgeContext`
 - `@app/ports/storageProtection`
 - `@app/ports/vetDocsFolder`
-- `@domain/imageOptimizationSpec`
-- `@domain/inputSanitization`
-- `@domain/models`
-- `@utils/useAccessibleDialog`
-- `@utils/useAsyncSubmitLock`
-- `@utils/webFileActions`
-- `DialogShell`
 - `ModuleBadgeInspectorHost`
 - `settings-sync/settingsClasses`
 
