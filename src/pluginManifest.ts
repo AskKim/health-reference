@@ -20,7 +20,7 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/health-reference',
-  version: '0.1.0-alpha.1',
+  version: '0.1.0-alpha.2',
   moduleId: 'healthReference',
   kind: 'panel',
   title: 'Health Reference Library Plugin',
@@ -29,13 +29,6 @@ export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   "@app/PlatformBridgeContext",
   "@app/ports/storageProtection",
   "@app/ports/vetDocsFolder",
-  "@domain/imageOptimizationSpec",
-  "@domain/inputSanitization",
-  "@domain/models",
-  "@utils/useAccessibleDialog",
-  "@utils/useAsyncSubmitLock",
-  "@utils/webFileActions",
-  "DialogShell",
   "ModuleBadgeInspectorHost",
   "settings-sync/settingsClasses"
 ]),

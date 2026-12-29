@@ -22,7 +22,7 @@ import {
   useConnectivityStatus,
 } from '../app/ports/storageProtection';
 import { downloadBlobDirect } from '@utils/webFileActions';
-import { useAccessibleDialog } from '@utils/useAccessibleDialog';
+import { useAccessibleDialog } from '@askkim/offline-pwa-engine/react/useAccessibleDialog';
 import { DialogShell } from './DialogShell';
 import { ModuleBadge } from './ModuleBadgeInspectorHost';
 import { HealthWikiCardsSection } from './settings-sync/HealthReferenceCards';

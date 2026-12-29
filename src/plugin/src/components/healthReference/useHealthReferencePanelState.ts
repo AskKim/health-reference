@@ -4,7 +4,7 @@
  */
 
 import { useCallback, useDeferredValue, useEffect, useId, useMemo, useRef, useState } from 'react';
-import { useAsyncSubmitLock } from '@utils/useAsyncSubmitLock';
+import { useAsyncSubmitLock } from '@askkim/offline-pwa-engine/react/useAsyncSubmitLock';
 import {
   ALLOWED_VET_DOCS_REMINDER_INTERVALS,
   evaluateVetDocsBackupReminder,
@@ -78,8 +78,8 @@ export type HealthReferencePanelState = {
   handleMapRef: React.MutableRefObject<Map<string, import('../HealthReferencePanelPluginProps').HealthReferenceVetFileHandle>>;
   pickedFileMapRef: React.MutableRefObject<Map<string, File>>;
   activePreviewUrlRef: React.MutableRefObject<string | null>;
-  folderLock: ReturnType<typeof import('@utils/useAsyncSubmitLock').useAsyncSubmitLock>;
-  pdfOpenLock: ReturnType<typeof import('@utils/useAsyncSubmitLock').useAsyncSubmitLock>;
+  folderLock: ReturnType<typeof import('@askkim/offline-pwa-engine/react/useAsyncSubmitLock').useAsyncSubmitLock>;
+  pdfOpenLock: ReturnType<typeof import('@askkim/offline-pwa-engine/react/useAsyncSubmitLock').useAsyncSubmitLock>;
   lastNoteSaveRef: React.MutableRefObject<{ key: string; at: number } | null>;
   blockedNoteKey: string | null;
   setBlockedNoteKey: React.Dispatch<React.SetStateAction<string | null>>;
