@@ -1,6 +1,6 @@
 {
   "name": "@askkim/health-reference",
-  "version": "0.1.0-alpha.3",
+  "version": "0.1.0-alpha.4",
   "private": false,
   "description": "Route-less Health Reference wiki links, local veterinary PDF folder pointer, and document backup reminder plugin for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -25,7 +25,11 @@
       "types": "./dist/pluginManifest.d.ts",
       "import": "./dist/pluginManifest.js"
     },
-    "./source/*": "./src/plugin/*"
+    "./source/*": "./src/plugin/*",
+    "./healthReference": {
+      "types": "./src/healthReference.ts",
+      "import": "./src/healthReference.ts"
+    }
   },
   "files": [
     "dist",
